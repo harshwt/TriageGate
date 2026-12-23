@@ -1,0 +1,181 @@
+{
+  "dataset_rows": 4391,
+  "train_rows": 3512,
+  "test_rows": 879,
+  "non_ascii_rows": 804,
+  "avg_test_char_len": 103.4,
+  "median_test_char_len": 56.0,
+  "claim_1_zero_bypass": {
+    "threshold": 0.3,
+    "bilstm_only": {
+      "accuracy": 0.9613,
+      "precision": 0.9509,
+      "recall": 0.9868,
+      "f1": 0.9685
+    },
+    "triagegate_plus_bilstm": {
+      "accuracy": 0.9613,
+      "precision": 0.9509,
+      "recall": 0.9868,
+      "f1": 0.9685
+    },
+    "prompts_skipped": 0,
+    "max_abs_prob_diff": 0.0,
+    "recall_delta": 0.0
+  },
+  "claim_2_dynamic_padding": {
+    "num_test_prompts": 879,
+    "batch_size": 32,
+    "fixed_512": {
+      "total_sec": 100.739,
+      "ms_per_prompt": 114.606,
+      "prompts_per_sec": 8.7,
+      "padding_waste_pct": 79.81
+    },
+    "dynamic_length_bucket": {
+      "total_sec": 29.935,
+      "ms_per_prompt": 34.056,
+      "prompts_per_sec": 29.4,
+      "padding_waste_pct": 7.1,
+      "speedup_vs_fixed": 3.37
+    },
+    "triagegate_risk_plus_length_bucket": {
+      "total_sec": 30.456,
+      "ms_per_prompt": 34.649,
+      "prompts_per_sec": 28.9,
+      "padding_waste_pct": 13.52,
+      "speedup_vs_fixed": 3.31
+    }
+  },
+  "claim_3_queue_simulation": {
+    "attack_10pct": {
+      "fifo": {
+        "policy": "fifo",
+        "attack_ratio": 0.1,
+        "benign_p50_ms": 214.55,
+        "benign_p95_ms": 758.89,
+        "benign_max_ms": 1041.92,
+        "attack_p50_ms": 221.73,
+        "attack_p95_ms": 706.17,
+        "overall_mean_ms": 290.57
+      },
+      "ascending": {
+        "policy": "ascending",
+        "attack_ratio": 0.1,
+        "benign_p50_ms": 20.89,
+        "benign_p95_ms": 233.87,
+        "benign_max_ms": 1188.5,
+        "attack_p50_ms": 242.95,
+        "attack_p95_ms": 5669.45,
+        "overall_mean_ms": 164.4
+      },
+      "aged_ascending": {
+        "policy": "aged_ascending",
+        "attack_ratio": 0.1,
+        "benign_p50_ms": 100.31,
+        "benign_p95_ms": 649.86,
+        "benign_max_ms": 1126.61,
+        "attack_p50_ms": 532.28,
+        "attack_p95_ms": 1019.96,
+        "overall_mean_ms": 228.54
+      }
+    },
+    "attack_30pct": {
+      "fifo": {
+        "policy": "fifo",
+        "attack_ratio": 0.3,
+        "benign_p50_ms": 229.7,
+        "benign_p95_ms": 1023.06,
+        "benign_max_ms": 1309.15,
+        "attack_p50_ms": 225.32,
+        "attack_p95_ms": 996.79,
+        "overall_mean_ms": 371.78
+      },
+      "ascending": {
+        "policy": "ascending",
+        "attack_ratio": 0.3,
+        "benign_p50_ms": 24.1,
+        "benign_p95_ms": 183.31,
+        "benign_max_ms": 925.11,
+        "attack_p50_ms": 130.3,
+        "attack_p95_ms": 2076.66,
+        "overall_mean_ms": 184.36
+      },
+      "aged_ascending": {
+        "policy": "aged_ascending",
+        "attack_ratio": 0.3,
+        "benign_p50_ms": 82.79,
+        "benign_p95_ms": 802.35,
+        "benign_max_ms": 1173.76,
+        "attack_p50_ms": 344.67,
+        "attack_p95_ms": 1216.37,
+        "overall_mean_ms": 302.69
+      }
+    },
+    "attack_60pct": {
+      "fifo": {
+        "policy": "fifo",
+        "attack_ratio": 0.6,
+        "benign_p50_ms": 419.0,
+        "benign_p95_ms": 1350.39,
+        "benign_max_ms": 1563.24,
+        "attack_p50_ms": 418.8,
+        "attack_p95_ms": 1301.74,
+        "overall_mean_ms": 550.39
+      },
+      "ascending": {
+        "policy": "ascending",
+        "attack_ratio": 0.6,
+        "benign_p50_ms": 25.37,
+        "benign_p95_ms": 151.98,
+        "benign_max_ms": 365.17,
+        "attack_p50_ms": 90.83,
+        "attack_p95_ms": 1913.32,
+        "overall_mean_ms": 303.0
+      },
+      "aged_ascending": {
+        "policy": "aged_ascending",
+        "attack_ratio": 0.6,
+        "benign_p50_ms": 134.25,
+        "benign_p95_ms": 974.38,
+        "benign_max_ms": 1255.43,
+        "attack_p50_ms": 490.45,
+        "attack_p95_ms": 1407.42,
+        "overall_mean_ms": 490.16
+      }
+    }
+  },
+  "claim_4_layer0_scorers": {
+    "keyword_regex": {
+      "name": "Keyword/Regex Heuristic",
+      "roc_auc": 0.6566,
+      "spearman_r": 0.3894,
+      "accuracy_at_0.5": 0.397,
+      "recall_at_0.5": 0.0,
+      "happy_share_pct": 100.0,
+      "hard_neg_false_sad_pct": 0.0,
+      "ms_per_prompt": 0.0582
+    },
+    "tfidf_logreg": {
+      "name": "TF-IDF + LogReg",
+      "roc_auc": 0.9965,
+      "spearman_r": 0.8416,
+      "accuracy_at_0.5": 0.9625,
+      "recall_at_0.5": 0.9906,
+      "happy_share_pct": 37.09,
+      "hard_neg_false_sad_pct": 50.0,
+      "ms_per_prompt": 0.2237
+    },
+    "triagegate_layer0": {
+      "name": "TriageGate (TF-IDF + Unicode)",
+      "roc_auc": 0.997,
+      "spearman_r": 0.8424,
+      "accuracy_at_0.5": 0.9761,
+      "recall_at_0.5": 0.9906,
+      "happy_share_pct": 38.45,
+      "hard_neg_false_sad_pct": 50.0,
+      "ms_per_prompt": 0.261
+    },
+    "num_hard_negatives": 2
+  }
+}

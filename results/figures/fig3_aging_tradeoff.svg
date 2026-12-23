@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="325" viewBox="0 0 740 325" font-family="Segoe UI, Arial, sans-serif">
+<rect width="740" height="325" fill="#ffffff"/>
+<text x="385.0" y="28" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Aging Factor (lambda) Trade-Off — 30% Attack Mix (util = 0.92)</text>
+<text x="24" y="155.0" text-anchor="middle" font-size="11" fill="#334155" transform="rotate(-90 24 155.0)">Wait Time (ms)</text>
+<line x1="75.0" y1="260.0" x2="695.0" y2="260.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+<text x="67.0" y="264.0" text-anchor="end" font-size="10" fill="#475569">0</text>
+<line x1="75.0" y1="207.5" x2="695.0" y2="207.5" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+<text x="67.0" y="211.5" text-anchor="end" font-size="10" fill="#475569">600</text>
+<line x1="75.0" y1="155.0" x2="695.0" y2="155.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+<text x="67.0" y="159.0" text-anchor="end" font-size="10" fill="#475569">1200</text>
+<line x1="75.0" y1="102.5" x2="695.0" y2="102.5" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+<text x="67.0" y="106.5" text-anchor="end" font-size="10" fill="#475569">1800</text>
+<line x1="75.0" y1="50.0" x2="695.0" y2="50.0" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+<text x="67.0" y="54.0" text-anchor="end" font-size="10" fill="#475569">2400</text>
+<text x="75.0" y="278.0" text-anchor="middle" font-size="10" fill="#334155">0</text>
+<text x="178.3" y="278.0" text-anchor="middle" font-size="10" fill="#334155">0.0001</text>
+<text x="281.7" y="278.0" text-anchor="middle" font-size="10" fill="#334155">0.00025</text>
+<text x="385.0" y="278.0" text-anchor="middle" font-size="10" fill="#334155">0.0005</text>
+<text x="488.3" y="278.0" text-anchor="middle" font-size="10" fill="#334155">0.001</text>
+<text x="591.7" y="278.0" text-anchor="middle" font-size="10" fill="#334155">0.002</text>
+<text x="695.0" y="278.0" text-anchor="middle" font-size="10" fill="#334155">0.005</text>
+<text x="385.0" y="298.0" text-anchor="middle" font-size="11" fill="#334155">Aging Factor lambda (priority = r - lambda * wait_ms)</text>
+<polyline fill="none" stroke="#10b981" stroke-width="2.5" points="75.0,257.9 178.3,257.6 281.7,257.4 385.0,257.1 488.3,255.0 591.7,252.8 695.0,247.9"/>
+<circle cx="75.0" cy="257.9" r="3.5" fill="#10b981"/>
+<circle cx="178.3" cy="257.6" r="3.5" fill="#10b981"/>
+<circle cx="281.7" cy="257.4" r="3.5" fill="#10b981"/>
+<circle cx="385.0" cy="257.1" r="3.5" fill="#10b981"/>
+<circle cx="488.3" cy="255.0" r="3.5" fill="#10b981"/>
+<circle cx="591.7" cy="252.8" r="3.5" fill="#10b981"/>
+<circle cx="695.0" cy="247.9" r="3.5" fill="#10b981"/>
+<polyline fill="none" stroke="#0ea5e9" stroke-width="2.5" points="75.0,244.0 178.3,244.8 281.7,245.3 385.0,244.1 488.3,210.7 591.7,189.8 695.0,180.0"/>
+<circle cx="75.0" cy="244.0" r="3.5" fill="#0ea5e9"/>
+<circle cx="178.3" cy="244.8" r="3.5" fill="#0ea5e9"/>
+<circle cx="281.7" cy="245.3" r="3.5" fill="#0ea5e9"/>
+<circle cx="385.0" cy="244.1" r="3.5" fill="#0ea5e9"/>
+<circle cx="488.3" cy="210.7" r="3.5" fill="#0ea5e9"/>
+<circle cx="591.7" cy="189.8" r="3.5" fill="#0ea5e9"/>
+<circle cx="695.0" cy="180.0" r="3.5" fill="#0ea5e9"/>
+<polyline fill="none" stroke="#ef4444" stroke-width="2.5" points="75.0,78.3 178.3,70.0 281.7,90.4 385.0,107.3 488.3,137.7 591.7,153.6 695.0,164.4"/>
+<circle cx="75.0" cy="78.3" r="3.5" fill="#ef4444"/>
+<circle cx="178.3" cy="70.0" r="3.5" fill="#ef4444"/>
+<circle cx="281.7" cy="90.4" r="3.5" fill="#ef4444"/>
+<circle cx="385.0" cy="107.3" r="3.5" fill="#ef4444"/>
+<circle cx="488.3" cy="137.7" r="3.5" fill="#ef4444"/>
+<circle cx="591.7" cy="153.6" r="3.5" fill="#ef4444"/>
+<circle cx="695.0" cy="164.4" r="3.5" fill="#ef4444"/>
+<line x1="225" y1="306" x2="243" y2="306" stroke="#10b981" stroke-width="2.5"/>
+<text x="249" y="310" font-size="11" fill="#334155">Benign p50</text>
+<line x1="335" y1="306" x2="353" y2="306" stroke="#0ea5e9" stroke-width="2.5"/>
+<text x="359" y="310" font-size="11" fill="#334155">Benign p95</text>
+<line x1="445" y1="306" x2="463" y2="306" stroke="#ef4444" stroke-width="2.5"/>
+<text x="469" y="310" font-size="11" fill="#334155">Attack p95</text>
+</svg>

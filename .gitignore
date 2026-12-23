@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local caches
+.keras/
+.mplconfig/
+.ipynb_checkpoints/
+
+# Blog & social drafts (kept local, excluded from GitHub)
+TriageGate_Blog_Post.md
+TriageGate_LinkedIn_Post.md
+results/figures/triagegate_blog_cover.jpg
+
+# Large local artifacts (reproducible via triagegate_benchmark.py)
+models/*.keras
+data/*.parquet
+
+# OS
+.DS_Store
+Thumbs.db
