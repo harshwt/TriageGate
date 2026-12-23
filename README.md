@@ -52,4 +52,4 @@ python generate_figures_and_sweep.py
 
 ## License
 
-MIT (or update with your preferred license before publishing).
+MIT
