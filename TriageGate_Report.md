@@ -2,14 +2,6 @@
 
 **Title:** TriageGate: Zero-Bypass Priority Scheduling and Dynamic Batching for Prompt-Injection Detection  
 **Date:** December 23, 2026  
-**Workspace:** `c:\Users\Vishnu\Desktop\hpsp`  
-**Primary Artifacts:**
-- Baseline notebook: [AI_prompt_injection_detection.ipynb](file:///c:/Users/Vishnu/Desktop/hpsp/AI_prompt_injection_detection.ipynb)
-- Benchmark script: [triagegate_benchmark.py](file:///c:/Users/Vishnu/Desktop/hpsp/triagegate_benchmark.py)
-- Figures & aging sweep script: [generate_figures_and_sweep.py](file:///c:/Users/Vishnu/Desktop/hpsp/generate_figures_and_sweep.py)
-- Raw JSON results: [triagegate_results.json](file:///c:/Users/Vishnu/Desktop/hpsp/results/triagegate_results.json)
-- Aging sweep CSV: [aging_sweep_30pct.csv](file:///c:/Users/Vishnu/Desktop/hpsp/results/aging_sweep_30pct.csv)
-- Cached model: [bilstm_stage1.keras](file:///c:/Users/Vishnu/Desktop/hpsp/models/bilstm_stage1.keras)
 
 ---
 
